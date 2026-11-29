@@ -10,38 +10,31 @@
     padding: 0;
     box-sizing: border-box;
     font-family: "Roboto", sans-serif;
-    background-color: black;
-    color: white;
 }
 
 header {
     display: flex;
     justify-content: space-between;
     position: fixed;
+    background-color: black;
     width: 100%;
-    padding: 20px 0px;
+    padding: 18px 0px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.21);
+    z-index: 20;
 }
 
-header .titulo-site {
-    display: flex;
+.logo {
     margin-left: 30px;
-    gap: 10px;
-    h1 {
-        font-size: 1.5rem;
-        margin-top: 6px;
-    }
+    height: 50px;
 }
-span {
-    color: orangered;
-    font-weight: 510;
-    font-family: "Josefin Sans", sans-serif;
-    font-weight: bold;
-    text-shadow: 0px 0px 1px white;
+
+.imagem-logo {
+    height: 95%;
+    width: 140px;
 }
 
 nav {
-    margin-top: 8px;
+    margin-top: 10px;
     margin-right: 60px;
     
     
@@ -54,6 +47,7 @@ nav > ul {
 }
 
 nav ul li a {
+    color: white;
     text-decoration: none;
     font-weight: bolder;
     white-space: nowrap;
@@ -67,3 +61,79 @@ border-radius: 10px;
 color: black;
 
 }
+
+.apresentacao {
+    width: 100%;
+    height: 100vh;
+}
+
+.apresentacao .apresentacao-container {
+    position: relative;
+    background-image: url("midias/carrossel-curry-final-nba-15936-1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.apresentacao-text {
+    position: absolute;
+    background-color: transparent;
+    margin-left: 50px;
+    margin-top: -60px;
+    width: 50%;
+    border-radius: 40%;
+}
+
+.apresentacao-text h1 {
+    color: white;
+    font-size: 4.8rem;
+    font-weight: bold;
+    text-shadow: 3px 3px 8px black;
+
+    span {
+        color: orangered;
+    }
+}
+
+.apresentacao-text p {
+    color: white;
+    margin-top: 20px;
+    font-size: 1.3rem;
+    text-align: justify;
+    line-height: 30px;
+    text-shadow: 1px 1px 1px black;
+    margin-bottom: 30px;
+    font-family: "Josefin Sans", sans-serif;
+}
+
+.apresentacao-text button {
+    padding: 15px;
+    background-color: orangered;
+    border-radius: 30px;
+    font-size: 1.1rem;
+    color: black;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.apresentacao-text button:hover {
+    transition: 0.8s;
+    box-shadow: 4px 0px 20px orange;
+}
+
+.apresentacao .apresentacao-container::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.1));
+    z-index: 0;
+}
+
+
